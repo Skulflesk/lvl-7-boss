@@ -1,21 +1,16 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Enemy Hit Counter</title>
+    <title>Enemy Counter</title>
 </head>
 
 <body>
 
-    <h1>Enemy Hit Counter</h1>
+    <h1>Enemy Counter</h1>
 
-    <h2>Enemies Hit: <span id="enemyCount">0</span></h2>
+    <h2>Number of Enemies: <span id="enemyCount">0</span></h2>
 
-    <p>Click the enemy to hit it.</p>
-
-    <div id="game">
-        <div id="player"></div>
-        <div id="enemy" onclick="hitEnemy()"></div>
-    </div>
+    <button onclick="addEnemy()">Add Enemy</button>
 
     <script src="game.js"></script>
 

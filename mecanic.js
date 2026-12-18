@@ -1,8 +1,8 @@
 var enemyCount = 0;
 
-function hitEnemy()
+function addEnemy()
 {
     enemyCount++;
 
-    console.log("Enemies hit: " + enemyCount);
+    document.getElementById("enemyCount").innerHTML = enemyCount;
 }
